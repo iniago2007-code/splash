@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
 
 /* GLOBAL STYLES */
@@ -49,10 +48,8 @@ button {
   position: relative;
   color: white;
   background-image:
-    linear-gradient(
-      rgba(0, 0, 0, 0.55),
-      rgba(0, 0, 0, 0.55)
-    ),
+    linear-gradient(rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.55)),
     url("image/000.jpg");
   background-size: cover;
   background-position: center;
@@ -297,28 +294,22 @@ button {
 
 .arrival-one {
   background-image:
-    linear-gradient(
-      rgba(0, 0, 0, 0.45),
-      rgba(0, 0, 0, 0.45)
-    ),
+    linear-gradient(rgba(0, 0, 0, 0.45),
+      rgba(0, 0, 0, 0.45)),
     url("image/005.jpg");
 }
 
 .arrival-two {
   background-image:
-    linear-gradient(
-      rgba(0, 0, 0, 0.4),
-      rgba(0, 0, 0, 0.4)
-    ),
+    linear-gradient(rgba(0, 0, 0, 0.4),
+      rgba(0, 0, 0, 0.4)),
     url("image/006.jpg");
 }
 
 .arrival-three {
   background-image:
-    linear-gradient(
-      rgba(0, 0, 0, 0.35),
-      rgba(0, 0, 0, 0.35)
-    ),
+    linear-gradient(rgba(0, 0, 0, 0.35),
+      rgba(0, 0, 0, 0.35)),
     url("image/007.jpg");
 }
 
@@ -677,7 +668,7 @@ button {
 
 /* FOOTER SPACING */
 
-.shop-main + .footer {
+.shop-main+.footer {
   padding-top: 50px;
 }
 
@@ -725,7 +716,10 @@ button {
     margin-top: 15px;
   }
 
-  .shop-main + .footer {
+  .shop-main+.footer {
     padding-top: 35px;
   }
 }
+
+
+
